@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Data files - Ignore EVERYTHING inside these folders
+data/raw/*
+data/processed/*
+data/results/*
+
+# ...But allow the folder structure to exist
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/results/.gitkeep
+
+# Keep folder structure but not files
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/results/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+._.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Reports (images are okay to commit, but can exclude if too many)
+# Uncomment if you don't want to track images:
+# reports/figures/**/*.png
+# reports/figures/**/*.jpg
